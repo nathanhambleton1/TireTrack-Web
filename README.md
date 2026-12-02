@@ -135,3 +135,7 @@ against red (REPLACE) separates by only ΔE 5.8–7.8 under deuteranopia, and am
 against green by ΔE 2.6 — not enough to carry identity by colour alone. Panel
 titles and direct labels do that work instead. Palettes were checked against the
 `#17181b` chart surface rather than eyeballed.
+
+## License
+
+[MIT](LICENSE)
